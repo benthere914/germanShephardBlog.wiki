@@ -1,0 +1,1 @@
+![](https://github.com/benthere914/germanShephardBlog/blob/main/pages/photos/schema.png)
